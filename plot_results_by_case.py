@@ -16,7 +16,7 @@ aggregated = data.groupby(["Method", "Num_Elements"]).agg(
 ).reset_index()
 
 # Create a figure with 3 subplots
-fig, axes = plt.subplots(1, 3, figsize=(18, 6), sharey=True)
+fig, axes = plt.subplots(3, 1, figsize=(20, 40), sharey=True)
 case_types = ["Best_Case", "Average_Case", "Worst_Case"]
 plot_titles = ["Best Case", "Average Case", "Worst Case"]
 
