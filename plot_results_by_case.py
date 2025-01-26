@@ -42,4 +42,4 @@ for ax, case, title in zip(axes, case_types, plot_titles):
 plt.tight_layout()
 
 # Save the figure as a PDF
-plt.savefig("comparisons.pdf")
+plt.savefig("comparisons_by_case.pdf")
