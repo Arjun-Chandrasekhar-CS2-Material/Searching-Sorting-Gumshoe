@@ -31,6 +31,7 @@ public class TestMysteryMethods
             int[] numbers = new Random().ints(arraySize, -100, 101).toArray();
 
             // picks a potential search key
+            // each method takes a search key as input but not all of them use the search key
             int key;
             Random random = new Random();
             if (random.nextBoolean()) 
@@ -47,7 +48,8 @@ public class TestMysteryMethods
             // decide which mystery method to call
             // randomly pick an number between 1 and 5 (inclusive)
             int method = random.nextInt(5) + 1;
-            // each method takes a search key as input but not all of them use the search key
+            
+            // Run the appropriate method and store the resulting comparisons used by that method
             int comparisons;
             if (method == 1) 
             {
