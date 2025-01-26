@@ -6,7 +6,7 @@ import java.util.Arrays;
 
 public class TestMysteryMethods
 {
-    String OUTPUT_FILE_NAME = "comparisons.csv";
+    private static String OUTPUT_FILE_NAME = "comparisons.csv";
 
     public static void main(String[] args) {
         if(args[0].equalsIgnoreCase("Random"))
@@ -67,7 +67,7 @@ public class TestMysteryMethods
             {
                 comparisons = MysteryMethods.mysteryMethod4(numbers, key);
             } 
-            else if (method == 5) 
+            else // method == 5
             {
                 comparisons = MysteryMethods.mysteryMethod5(numbers, key);
             }
@@ -84,7 +84,7 @@ public class TestMysteryMethods
             // We use a try/catch block just in case there is an error opening or writing to the file
             try 
             {
-                FileWriter writer = new FileWriter(OUTPUT_FILE_NAME, true)
+                FileWriter writer = new FileWriter(OUTPUT_FILE_NAME, true);
                 // If this is our first time writing to the file, add a header line
                 if(firstTime)
                 {
@@ -103,6 +103,7 @@ public class TestMysteryMethods
         {
             // TODO: you should add code to create cleverly chosen inputs that will help you identify the methods
             // The code above provides a template for how to call the methods and write data to file
+            
         }
     }
 }
