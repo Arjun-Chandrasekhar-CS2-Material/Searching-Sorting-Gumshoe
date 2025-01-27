@@ -15,6 +15,9 @@ aggregated = data.groupby(["Method", "Num_Elements"]).agg(
     Worst_Case=("Comparisons", "max")
 ).reset_index()
 
+sns.set()
+sns.set_context("poster")
+
 # Create a figure with 5 subplots, one for each method
 methods = aggregated["Method"].unique()
 fig, axes = plt.subplots(len(methods), 1, figsize=(20, 40), sharex=True)

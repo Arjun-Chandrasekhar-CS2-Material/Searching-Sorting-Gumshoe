@@ -21,7 +21,9 @@ case_types = ["Best_Case", "Average_Case", "Worst_Case"]
 plot_titles = ["Best Case", "Average Case", "Worst Case"]
 
 # Define color palette for the methods
-palette = sns.color_palette("tab10", len(aggregated["Method"].unique()))
+#palette = sns.color_palette("tab10", len(aggregated["Method"].unique()))
+sns.set()
+sns.set_context("poster")
 
 for ax, case, title in zip(axes, case_types, plot_titles):
     # Plot each method as a line plot
