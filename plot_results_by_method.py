@@ -15,8 +15,9 @@ aggregated = data.groupby(["Method", "Num_Elements"]).agg(
     Worst_Case=("Comparisons", "max")
 ).reset_index()
 
-sns.set()
-sns.set_context("poster")
+#sns.set_theme()
+#sns.set_context("poster")
+sns.axes_style("darkgrid")
 
 # Create a figure with 5 subplots, one for each method
 methods = aggregated["Method"].unique()
@@ -29,6 +30,7 @@ for ax, method in zip(axes, methods):
         x="Num_Elements",
         y="Best_Case",
         label="Best Case",
+        linewidth=5,
         ax=ax
     )
     sns.lineplot(
@@ -36,6 +38,7 @@ for ax, method in zip(axes, methods):
         x="Num_Elements",
         y="Average_Case",
         label="Average Case",
+        linewidth=5,
         ax=ax
     )
     sns.lineplot(
@@ -43,12 +46,14 @@ for ax, method in zip(axes, methods):
         x="Num_Elements",
         y="Worst_Case",
         label="Worst Case",
+        linewidth=5,
         ax=ax
     )
-    ax.set_title(f"Method {method}")
-    ax.set_xlabel("Number of Elements")
-    ax.set_ylabel("Number of Comparisons")
-    ax.legend()
+    ax.set_title(f"Method {method}", fontsize=50)
+    ax.set_xlabel("Number of Elements", fontsize=30)
+    ax.set_ylabel("Number of Comparisons", fontsize=30)
+    ax.tick_params(labelsize=30)
+    ax.legend(fontsize=30)
 
 # Adjust layout
 plt.tight_layout()
