@@ -1,31 +1,46 @@
-# Template repository
+# Searching and Sorting Gumshoe
 
-This is a template from which to create new CS2 assignment repositories. When you create one follow the following checklist:
+In this project you will play the role of detective. There is a compiled class file called `MysteryMethods.class` which implements five mystery methods. Each mystery method implements a searching/sorting algorithm that you have studied and implemented. But since it is a compiled class file, you can't look at the human-readable source code to figure out which method is which. Instead, you will have to write a separate file that runs the methods, records the runtimes, analyzes the runtimes, and identifies the mystery methods based on the runtimes.
 
-- [ ] Update the jar attribute in `build.gradle` to use the correct main file, and rename the jar output
-- [ ] Insert the correct jar file name in `run.bash`
+Here is the (project writeup)[https://docs.google.com/document/d/1OqUCk_tINFs_VPANI1IAoSuezP334s9fPXjOHaG1RnQ/edit?usp=sharing]
 
 ## Code to Write
 
-Fill this in
+You will be designing your own test cases in `TestMysteryMethods.java`. You will be writing code to run each of the mystery methods on carefully chosen inputs that will help uncover the identity of each method. See the writeup for more details.
 
-## Unit Testing
+## Running your Java code
 
-To test the functionality of your code, type the following in the console and press enter:
+You won't be using `gradle` to run the code; you'll just run it the old-fashioned way. First compile it:
+
 ```
-gradle test
+javac TestMysteryMethods.java
 ```
 
-## Running Without Unit Testing
+Then run your code
 
-Sometimes a test won't pass, and you don't understand why. In these situations, it can be helpful to run the code without testing it.
-Perhaps you want to add print statements to the code that output the values of variables for the sake of troubleshooting. There is a
-`main` method inside of the class `CustomStringMain.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
 ```
-bash run.bash
+java TestMysteryMethods
 ```
-This command still uses `gradle`, so you'll see a message about the build succeeding before seeing any output from your
-code. Of course, this assumes your code has no syntax errors and successfully compiles. It cannot run if it cannot compile.
+
+The project writeup has more details on the two different modes you can use to run the code. The code will write data about the runtime of each method to the file `comparisons.csv`.
+
+## Running the Python scripts
+
+There are three `python` scripts that will create plots of the runtimes for each of the mystery methods. You can run them as follows:
+
+```
+python plot_results_by_case.py
+```
+
+```
+python plot_results_by_method.py
+```
+
+```
+python plot_predicted_runtime.py <method> <case> <runtime>
+```
+
+The last script takes 3 command line arguments that tell it which method you want to analyze, which case you want to analyze, and what predicted theoretical runtime you want to compare the actual runtime against. See the writeup for more details on how to run this script.
 
 ## Saving your work
 
@@ -38,3 +53,13 @@ git push
 ```
 
 If these three commands do not all succeed, then your code is not in the repository yet. If any of these commands give errors indicating that the code cannot be added, committed, or pushed, then let me know so that I can help.
+
+## Saving and viewing the runtime plots
+
+I have created a special script for using git commands to save and push the PDF files containing the runtime plots. Run it as follows:
+
+```
+bash push-pdfs.bash
+```
+
+Unfortunately you cannot view the PDFs in Github Codespaces. You will have to go back to the original repository and refresh the page to view each of the various plots.
