@@ -29,3 +29,6 @@ build/
 .project
 
 comparisons.csv
+
+# ignore the source code!!
+MysteryMethods.java
