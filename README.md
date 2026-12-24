@@ -2,7 +2,7 @@
 
 In this project you will play the role of detective. There is a compiled class file called `MysteryMethods.class` which implements five mystery methods. Each mystery method implements a searching/sorting algorithm that you have studied and implemented. But since it is a compiled class file, you can't look at the human-readable source code to figure out which method is which. Instead, you will have to write a separate file that runs the methods, records the runtimes, analyzes the runtimes, and identifies the mystery methods based on the runtimes.
 
-Here is the (project writeup)[https://docs.google.com/document/d/1OqUCk_tINFs_VPANI1IAoSuezP334s9fPXjOHaG1RnQ/edit?usp=sharing]
+Here is the [project writeup](https://docs.google.com/document/d/1OqUCk_tINFs_VPANI1IAoSuezP334s9fPXjOHaG1RnQ/edit?usp=sharing)
 
 ## Code to Write
 
